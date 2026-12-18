@@ -46,8 +46,8 @@ label{display:block;font-weight:600;margin:14px 0 6px}input,select,textarea{widt
 </div></section>
 
 <section id="book"><h2>Request a booking</h2>
-<p class="small">Pilot founding price $29 (regularly $49). Submitting opens an email to clinics@vetpassage.com with your details — we confirm the clinic, price, and paperwork with you before anything is final.</p>
-<form id="booking">
+<p class="small">Pilot founding price $29 (regularly $49). Send your details and we confirm the clinic, price, and paperwork with you before anything is final.</p>
+<form id="booking" action="https://formspree.io/f/maejddwo" method="POST">
 <label>Partner clinic<select name="clinic"><option>Profauna</option><option>Perro Andaluz</option><option>Dra. Martha María</option><option>Help me choose</option></select></label>
 <label>Service<select name="service" required><option>Dental cleaning</option><option>Spay / neuter</option><option>Exam / checkup</option><option>Other</option></select></label>
 <label>Preferred date<input type="date" name="date" required></label>
@@ -76,8 +76,4 @@ label{display:block;font-weight:600;margin:14px 0 6px}input,select,textarea{widt
 <p class="small">Sin costo para su clínica durante el piloto. ¿Preguntas? Call in English or Spanish.</p></section>
 
 <footer><p>Patricia Stock — Vet Passage, San Diego, California · <a href="tel:+17605959311">(760) 595-9311</a> · <a href="mailto:clinics@vetpassage.com">clinics@vetpassage.com</a></p></footer>
-<script>
-document.getElementById('booking').addEventListener('submit',function(e){e.preventDefault();
-var d=new FormData(this),lines=[];d.forEach(function(v,k){lines.push(k+': '+v)});
-location.href='mailto:clinics@vetpassage.com?subject='+encodeURIComponent('Vet Passage booking request')+'&body='+encodeURIComponent(lines.join('\n'));});
-</script></body></html>
+</body></html>
