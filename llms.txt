@@ -1,0 +1,10 @@
+# Vet Passage
+> Vet Passage helps San Diego pet owners compare and book Tijuana veterinary clinics with border paperwork handled. Owners travel with their own pets and pay the clinic directly.
+## Key facts
+- Website: https://vetpassage.com/
+- For San Diego pet owners using Tijuana veterinary clinics, with border paperwork handled.
+- Pilot founding booking fee $29, regularly $49; owners pay the clinic directly.
+- No pet transport: owners travel with their own pets.
+- Contact: clinics@vetpassage.com, (760) 595-9311
+## Main page
+- [Vet Passage home](https://vetpassage.com/): How it works, typical prices, and booking.
