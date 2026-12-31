@@ -48,7 +48,7 @@ label{display:block;font-weight:600;margin:14px 0 6px}input,select,textarea{widt
 
 <section id="book"><h2>Request a booking</h2>
 <p class="small">$49 vet booking, $49 transport booking, $79 for both — border paperwork both ways included. Send your details and we confirm the clinic, prices, and paperwork with you before anything is final. You pay the clinic and transport company direct.</p>
-<form id="booking" action="https://formspree.io/f/maejddwo" method="POST">
+<form id="booking" data-zoho-mirror="booking_type" action="https://formspree.io/f/maejddwo" method="POST">
 <label>What do you need booked?<select name="booking_type"><option>Vet visit + transport — $79 bundle</option><option>Vet visit only — $49</option><option>Transport only — $49</option><option>Help me choose</option></select></label>
 <label>Service<select name="service" required><option>Dental cleaning</option><option>Spay / neuter</option><option>Exam / checkup</option><option>Other</option></select></label>
 <label>Preferred date<input type="date" name="date" required></label>
@@ -73,7 +73,7 @@ label{display:block;font-weight:600;margin:14px 0 6px}input,select,textarea{widt
 
 <section id="ebook"><h2>Free e-book: Good Care Across the Border</h2>
 <p>Why smart pet owners book vets in Tijuana — quality care, honest prices, and paperwork handled by Vet Passage. Join our email list and we will send you the free e-book.</p>
-<form action="https://formspree.io/f/maejddwo" method="POST"><input type="hidden" name="form_type" value="ebook_signup"><label>Your name<input name="name" required></label><label>Email<input type="email" name="email" required></label><button class="btn" type="submit">Send me the free e-book</button></form></section>
+<form action="https://crm.zoho.com/crm/WebToLeadForm" method="POST" accept-charset="UTF-8"><input type="hidden" name="xnQsjsdp" value="38a5c4cdd5ebe41d4bfd8033008c364ae5d6a2d45504b7c8de1be0b10f1c9f55"><input type="hidden" name="xmIwtLD" value="d88b28482a2f6172085344380009bbb828104b1d15b176222b030c52e9ce878b59b02bf8392673785c34767943c3e024"><input type="hidden" name="actionType" value="TGVhZHM="><input type="hidden" name="returnURL" value="https://vetpassage.com/#ebook"><label>First name<input name="First Name" autocomplete="given-name" required></label><label>Last name<input name="Last Name" autocomplete="family-name" required></label><label>Email<input type="email" name="Email" autocomplete="email" required></label><label>Phone<input type="tel" name="Phone" autocomplete="tel"></label><label>Company / household<input name="Company" placeholder="Write Pet owner if this is personal" required></label><button class="btn" type="submit">Send me the free e-book</button><p class="note">Joins the Vet Passage list in our CRM. Questions? <a href="mailto:patricia@vetpassage.com">patricia@vetpassage.com</a> · <a href="tel:+17605959311">(760) 595-9311</a></p></form></section>
 
 <section id="clinics"><h2>For Tijuana clinics: booked customers, $0 during the pilot</h2>
 <p>No listing fee, no monthly fee, no commission for 90 days. Customers arrive prepared, expecting your price, travelling themselves. All we ask: a dated price list (kept private for quotes), a named WhatsApp contact, same-day confirmation, clarity on the return screwworm certificate, agreed cancellation terms, and a records &amp; aftercare summary. No exclusivity. Pilot target, stated as a target not a promise: 10–30 bookings a month across participating clinics.</p>
@@ -81,4 +81,7 @@ label{display:block;font-weight:600;margin:14px 0 6px}input,select,textarea{widt
 <p class="small">Sin costo para su clínica durante el piloto. ¿Preguntas? Call in English or Spanish.</p></section>
 
 <footer><p>Patricia Stock — Vet Passage, San Diego, California · <a href="tel:+17605959311">(760) 595-9311</a> · <a href="mailto:patricia@vetpassage.com">patricia@vetpassage.com</a></p><p><a href="https://www.facebook.com/profile.php?id=61597999138183" target="_blank" rel="noopener">Vet Passage on Facebook</a></p><p>© 2026 Vet Passage · Patricia Stock. All rights reserved.</p></footer>
+<script>
+document.querySelectorAll('form[data-zoho-mirror]').forEach(function(f){f.addEventListener('submit',function(){try{var fd=new FormData(f);var name=(fd.get('name')||'').toString().trim().split(/\s+/);var p=new URLSearchParams();p.set('xnQsjsdp','38a5c4cdd5ebe41d4bfd8033008c364ae5d6a2d45504b7c8de1be0b10f1c9f55');p.set('xmIwtLD','d88b28482a2f6172085344380009bbb828104b1d15b176222b030c52e9ce878b59b02bf8392673785c34767943c3e024');p.set('actionType','TGVhZHM=');p.set('returnURL','https://vetpassage.com/#ebook');p.set('First Name',name[0]||'');p.set('Last Name',name.slice(1).join(' ')||name[0]||'Lead');p.set('Email',(fd.get('email')||'').toString());p.set('Phone',(fd.get('phone')||'').toString());p.set('Company',(fd.get(f.dataset.zohoMirror)||f.dataset.zohoCompany||'Lead').toString());fetch('https://crm.zoho.com/crm/WebToLeadForm',{method:'POST',mode:'no-cors',keepalive:true,body:p});}catch(e){}});});
+</script>
 </body></html>
